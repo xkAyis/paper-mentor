@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文协作导师"
+  short_description: "从课题或现有稿件判断进度，分配人机任务，逐步核查证据并确认下一步"
+  default_prompt: "请用 $paper-mentor 判断我的论文进展，告诉我这一步 AI 能做什么、我需要判断什么，并在开始下一步前问我。"
